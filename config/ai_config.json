@@ -1,0 +1,6 @@
+{
+  "proxy_url": "",
+  "pollinations_enabled": true,
+  "notice": null,
+  "_aciklama": "proxy_url alanına kendi Cloudflare Worker adresinizi (https://...workers.dev) yazın. Bu dosya gizli bilgi içermez; API anahtarları yalnızca Cloudflare'de saklanır."
+}

@@ -1,0 +1,16 @@
+3D anatomi modelleri / 3D anatomy models
+
+Kaynak (Source): BodyParts3D, © The Database Center for Life Science (DBCLS)
+Lisans (License): Creative Commons Attribution-Share Alike 2.1 Japan (CC BY-SA 2.1 JP)
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+
+Bu klasördeki .f3d dosyaları BodyParts3D 4.0 (isa) OBJ verilerinden
+tools/build_anatomy.py ile türetilmiştir: sistemlere göre gruplanmış,
+sadeleştirilmiş (decimation) ve kompakt ikili formata dönüştürülmüştür.
+Türev eser olarak aynı lisans (CC BY-SA 2.1 JP) altında paylaşılır.
+
+Eklemeler (bu proje tarafından):
+- "Akciğer (yaklaşık yüzey)": bronş ağacı ve pulmoner damarların dışbükey
+  zarfından hesaplanmış yaklaşık yüzeydir (veri setinde akciğer yüzeyi yoktur).
+- "Omurilik ve periferik sinirler (şematik)": omur ve kemik konumlarından
+  üretilmiş şematik tüplerdir; gerçek anatomik model değildir.

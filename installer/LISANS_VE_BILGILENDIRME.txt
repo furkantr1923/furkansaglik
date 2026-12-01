@@ -1,0 +1,20 @@
+﻿FURKAN SAĞLIK MERKEZİ — Sürüm 1.0.0
+Geliştirici: Furkan Baykal
+
+ÖNEMLİ BİLGİLENDİRME
+- Bu uygulama kişisel sağlık yönetimi ve bilgilendirme amaçlıdır; bir doktor veya hastane değildir.
+- Kesin teşhis koymaz, reçete yazmaz, ilaç dozu değiştirmez. Acil durumlarda 112'yi arayın.
+- Sağlık verileriniz yalnızca bu bilgisayardaki yerel SQLite veritabanında saklanır; hesap, bulut
+  senkronizasyonu ve yedekleme yoktur. Veritabanı şifrelenmez; doğum tarihiyle giriş güçlü bir
+  güvenlik önlemi değildir. Bilgisayarınızı kullanıcı parolasıyla koruyun.
+- Yapay zekâ özellikleri internet bağlantısı gerektirir ve yalnızca onayınızla en az veriyi gönderir.
+- Windows sürümünde telefon araması ve SMS gönderimi yapılamaz.
+
+ÜÇÜNCÜ TARAF İÇERİK
+- 3D anatomi modelleri: BodyParts3D © The Database Center for Life Science (DBCLS),
+  Creative Commons Attribution-Share Alike 2.1 Japan lisansı ile.
+- Harita verisi: © OpenStreetMap katkıda bulunanlar (ODbL).
+- Yazı tipi: Inter — SIL Open Font License 1.1.
+- Flutter ve açık kaynak paketler kendi lisanslarıyla dağıtılır (uygulama içinde: Ayarlar > Açık kaynak lisansları).
+
+Kurulumu sürdürerek bu bilgilendirmeyi okuduğunuzu kabul edersiniz.
